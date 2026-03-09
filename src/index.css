@@ -11,3 +11,45 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.searchSection {
+  text-align: center;
+  padding: 10px 0px;
+  background-color: whitesmoke;
+}
+
+input {
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin: 0;
+  width: 60%;
+}
+
+.country_data{ 
+  padding: 20px; 
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;  
+}
+
+.countryCard{
+  width: 110px;
+  height: 110px;
+  padding: 10px;
+  border: 1px solid rgb(218, 211, 211);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.countryCard img{
+  width: 70%;
+  height: 40%;  
+}
+
+.countryname{
+  font-size: 14px;
+  font-weight: 700; 
+}
